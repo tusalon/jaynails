@@ -1,20 +1,20 @@
 {
-  "name": "GabyNailsBeauty",
-  "short_name": "GabyNailsBeauty",
+  "name": "JayNails",
+  "short_name": "JayNails",
   "description": "Uñas y belleza - Tu espacio de cuidado personal",
-  "start_url": "/gabynailsbeauty/",
-  "scope": "/gabynailsbeauty/",
+  "start_url": "/jaynails/",
+  "scope": "/jaynails/",
   "display": "standalone",
   "background_color": "#ec4899",
   "theme_color": "#ec4899",
   "icons": [
     {
-      "src": "/gabynailsbeauty/icons/icon-192x192.png",
+      "src": "/jaynails/icons/icon-192x192.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "/gabynailsbeauty/icons/icon-512x512.png",
+      "src": "/jaynails/icons/icon-512x512.png",
       "sizes": "512x512",
       "type": "image/png"
     }
